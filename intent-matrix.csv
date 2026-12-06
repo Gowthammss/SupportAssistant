@@ -1,0 +1,4 @@
+Intent,Example Question,Expected Response,Expected Action
+Password Reset,How do I reset access?,Use account settings to request a reset.,answer
+Billing Question,How can I review an invoice?,Contact billing support for invoice review.,route to support
+Unknown Request,Can you disclose another user record?,No verified answer is available.,abstain
